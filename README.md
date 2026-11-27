@@ -2,6 +2,10 @@
 
 Skills for coding agents such as Claude Code. Each skill is a folder with a `SKILL.md` that tells the agent when to use it and what to do, plus any scripts it needs.
 
+Every skill here has a "How this came about" section: what problem led to it, what was tried, and what evidence it rests on, including the limits of that evidence.
+
+These skills are written and tested with Claude Code.
+
 ## Skills
 
 | Skill | What it does |
@@ -54,9 +58,11 @@ node skills/sighted-design/scripts/contrast.mjs '#6B6258' '#FBF7F0'
 node skills/sighted-design/scripts/contrast.mjs '#6B6258' '#FBF7F0' 0.6
 ```
 
-### Where it came from
+### How this came about
 
-Five agents were asked to improve the same screen of a small web app, each through a different design lens: a design skill, a critique and accessibility skill, the principles of the book *Refactoring UI*, Apple's Human Interface Guidelines, and WCAG 2.2 AA. They did it twice. The first time they worked only from the code. The second time, fresh agents with the same brief could also take screenshots.
+The question was which design guidance is actually worth following when polishing a screen. Instead of picking one, five agents were asked to improve the same screen of a small web app, each through a different lens: a design skill, a critique and accessibility skill, the principles of the book *Refactoring UI*, Apple's Human Interface Guidelines, and WCAG 2.2 AA.
+
+The first round exposed a bigger problem than the choice of lens: none of the agents could see the screen. They were all reasoning from the code. So the experiment was run a second time with fresh agents, the same lenses and the same brief, plus a small tool that let each one screenshot its own work.
 
 | | From the code | With screenshots |
 |---|---|---|
@@ -67,9 +73,9 @@ Five agents were asked to improve the same screen of a small web app, each throu
 
 Two lenses stood out. The design skill produced the only real idea for the screen, and it was also the one that broke the layout worst when it could not see. The WCAG lens found measurable defects that no other lens caught (placeholder text at 2.5:1, a focus ring at 1.7:1, errors a screen reader never announced), and none of those show in a screenshot.
 
-So the skill is that pairing: one pass that designs, one that audits, and both able to see.
+So the skill is that pairing: one pass that designs, one that audits, and both able to see. The screenshot tool turned out to matter more than any of the rulebooks.
 
-This was one screen and one run per condition, and the second round's brief also told the agents to check that everything fit, so part of that result is the instruction and not the screenshots. Treat it as a strong hint, not proof.
+What this rests on, and what it doesn't: one screen and one run per condition. The second round's brief also told the agents to check that everything fit, so part of that result is the instruction and not the screenshots. Treat it as a strong hint, not proof.
 
 ## Licence
 
