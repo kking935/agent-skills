@@ -77,6 +77,14 @@ So the skill is that pairing: one pass that designs, one that audits, and both a
 
 What this rests on, and what it doesn't: one screen and one run per condition. The second round's brief also told the agents to check that everything fit, so part of that result is the instruction and not the screenshots. Treat it as a strong hint, not proof.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents working in this repo follow [AGENTS.md](AGENTS.md). Both come down to one command, which checks for private details, voice, and that every skill states its evidence and its sources:
+
+```bash
+node scripts/check.mjs
+```
+
 ## Sources and credit
 
 The skills in this repo are written from scratch. They borrow ideas from the sources below, and copy no text from any of them.
