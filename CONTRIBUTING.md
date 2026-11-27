@@ -5,7 +5,7 @@ Thanks for looking. This is a small personal collection, so the bar for adding a
 ## Adding or changing a skill
 
 1. Copy `skills/_template/` to `skills/your-skill-name/` and fill it in.
-2. Keep the two required sections in `SKILL.md`:
+2. Put only instructions in `SKILL.md`: the agent loads all of it every time. The skill's `README.md` is for people and needs two sections:
    - **How this came about**: the problem, what was tried, the evidence, and the limits of that evidence.
    - **Sources**: what the skill borrows ideas from, and each source's terms.
 3. Add a row to the skills table in the README, and a row to "Sources and credit" for any new source.

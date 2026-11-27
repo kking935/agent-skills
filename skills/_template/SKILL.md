@@ -26,11 +26,3 @@ Move long checklists and reference material into `references/` and point to them
 ## Report
 
 Say what the agent should tell the person at the end: what changed, what was checked, and what was not.
-
-## How this came about
-
-The problem that led to this skill, what was tried, and what evidence it rests on. State the limits of that evidence plainly: how many cases, how many runs, and what else could explain the result.
-
-## Sources
-
-Each source this skill borrows ideas from, what it informed, and its licence or terms. Copy no text from any of them. If there are none, write "None".

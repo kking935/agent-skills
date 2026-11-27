@@ -68,18 +68,3 @@ Fix every failure you can. List the ones you could not fix and why.
 ## 5. Report honestly
 
 Say what you changed and why, what you looked at (which sizes and modes), and what you did not check. Name any decision you made or reversed because of a screenshot. Attach or point to the before and after pictures. If you never saw the page, say that plainly.
-
-## How this came about
-
-It came out of a small experiment: five agents improved the same screen, each through a different design lens (a design skill, a critique and accessibility skill, the principles of the book *Refactoring UI*, Apple's Human Interface Guidelines, and WCAG 2.2 AA), first working only from the code and then again with screenshots. Working blind, four of the five pushed controls off the first phone screen and four altered a dark-mode image by guesswork. With screenshots, all five fit the screen, and most left the image alone once they had looked at it. The lens that designed best took the most risk and gained the most from seeing; the WCAG lens found real defects no other lens measured, none of which show in a picture. That is one screen and one run per condition, so treat it as a strong hint, not proof.
-
-This skill is the combination the experiment pointed to: one lens that designs, one that audits, and both able to see. It pairs well with a dedicated design skill for the creative step; it does not replace one.
-
-## Sources
-
-Ideas only; no text is copied from any of these.
-
-- Anthropic's `frontend-design` skill (Apache 2.0): the approach to the design step.
-- *Refactoring UI*, by Adam Wathan and Steve Schoger (a commercial book, all rights reserved): hierarchy and secondary actions.
-- Apple's Human Interface Guidelines (Apple's copyright, free to read): text sizes and touch targets on a phone.
-- WCAG 2.2, from the W3C (W3C document licence): the audit in `references/audit.md`, cited by success criterion number.

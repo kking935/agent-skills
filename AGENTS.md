@@ -32,11 +32,12 @@ node scripts/check.mjs
 
 Start from `skills/_template/`. A skill is a folder under `skills/` named in lowercase with hyphens, containing:
 
-- `SKILL.md`, with frontmatter (`name` matching the folder, and a `description` that says what the skill does and when to use it), then the instructions, then two required sections:
+- `SKILL.md`: frontmatter (`name` matching the folder, and a `description` that says what the skill does and when to use it), then the instructions and nothing else. Everything in this file is loaded by the agent every time the skill is used, so every line has to earn its place by changing what the agent does.
+- `README.md`: for people. What the skill needs, and two required sections:
   - `## How this came about`: the problem that led to it, what was tried, the evidence it rests on, and the limits of that evidence. If the evidence is one run on one case, say so.
   - `## Sources`: every source the skill borrows ideas from, and that source's terms. If there are none, say "None".
 - `scripts/` for any tools, and `references/` for longer material the agent reads only when needed.
-- A row in the README's skills table.
+- A row in the root README's skills table.
 
 Keep `SKILL.md` short enough to read in one go. Move checklists and long detail into `references/`.
 
@@ -44,7 +45,7 @@ Keep `SKILL.md` short enough to read in one go. Move checklists and long detail 
 
 - Ideas can be borrowed. Wording cannot. Write everything in this repo's own words, including short memorable phrases.
 - Before publishing, compare the skill against each source it draws on and reword anything that echoes it.
-- Record each source and its licence or terms in the skill's `## Sources` section and in the README's "Sources and credit" table. If you cannot find a source's terms, say that rather than guessing.
+- Record each source and its licence or terms in the skill's `README.md` under `## Sources`, and in the root README's "Sources and credit" table. If you cannot find a source's terms, say that rather than guessing.
 - Never copy text out of a book, a paid course or another skill, even with credit, unless its licence clearly allows it and the README says so.
 
 ## 6. Tools are tested where they live

@@ -92,10 +92,18 @@ for (const name of existsSync(skillsDir) ? readdirSync(skillsDir) : []) {
   const description = field("description") ?? "";
   if (description.length < 60) fail(skillFile, 3, "description is missing or too short to tell an agent when to use the skill");
   if (!/\buse (?:when|it when|this when|for)\b/i.test(description)) fail(skillFile, 3, 'description should say when to use the skill ("Use when ...")');
-  for (const heading of REQUIRED_HEADINGS) {
-    if (!body.includes(`\n${heading}\n`)) fail(skillFile, 0, `is missing the section "${heading}"`);
+  // The story and the sources are for people, so they live beside SKILL.md, not in
+  // it: everything in SKILL.md is loaded by the agent every time the skill is used.
+  const skillReadme = join(dir, "README.md");
+  if (!existsSync(skillReadme)) fail(dir, 0, "has no README.md (how it came about, and its sources)");
+  else {
+    const about = `\n${readFileSync(skillReadme, "utf8")}`;
+    for (const heading of REQUIRED_HEADINGS) {
+      if (!about.includes(`\n${heading}\n`)) fail(skillReadme, 0, `is missing the section "${heading}"`);
+      if (body.includes(`\n${heading}\n`)) fail(skillFile, 0, `has "${heading}", which belongs in the skill's README.md`);
+    }
   }
-  if (!isTemplate && !readme.includes(`skills/${name}/SKILL.md`)) fail(skillFile, 0, "is not listed in the README's skills table");
+  if (!isTemplate && !readme.includes(`skills/${name}/README.md`)) fail(skillFile, 0, "is not listed in the README's skills table");
 }
 
 // 4. Scripts at least parse.
