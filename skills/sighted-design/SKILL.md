@@ -31,9 +31,9 @@ If the page needs sign-in and you cannot see it, say so. Do not design a screen 
 
 Decide what the screen is for and who uses it before deciding how it looks. An older first-time user on a phone needs different things from an analyst at a desk.
 
-- **Make one considered move.** Find the single change that would make the screen feel made for its subject (two separate elements becoming one scene, the primary action finally labelled, type doing real work) and spend your boldness there. Keep everything around it quiet.
+- **Make one considered move.** Find the single change that would make the screen feel made for its subject (two separate elements becoming one scene, the primary action finally labelled, type doing real work) and take your one risk there. Keep everything around it quiet.
 - **Design the primary action first.** Make it unmistakable and give it a visible label that says what happens when it is pressed. An icon alone leaves people guessing.
-- **Make secondary actions look secondary.** Fewer borders, less weight, not smaller text. Not every button needs a background.
+- **Make secondary actions look secondary.** Fewer borders, less weight, not smaller text. A plain text button is often enough.
 - **Cut words.** Each sentence does one job. Delete text that repeats what the controls already say. Write from the user's side: what they can do, not how the system works.
 - **Remove template habits.** No all-caps eyebrow labels, no ornament for its own sake, no numbered steps for things that are not a sequence.
 - **Size for a phone.** Body text around 16 to 18px, tap targets at least 44px with space between them, everything important on the first screen.

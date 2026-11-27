@@ -77,6 +77,19 @@ So the skill is that pairing: one pass that designs, one that audits, and both a
 
 What this rests on, and what it doesn't: one screen and one run per condition. The second round's brief also told the agents to check that everything fit, so part of that result is the instruction and not the screenshots. Treat it as a strong hint, not proof.
 
+## Sources and credit
+
+The skills in this repo are written from scratch. They borrow ideas from the sources below, and copy no text from any of them.
+
+| Source | What it informed | Its terms |
+|---|---|---|
+| Anthropic's `frontend-design` skill | The approach to the design step in sighted-design: choices grounded in the subject, one risk, restraint, avoiding templated defaults | Apache 2.0 |
+| *Refactoring UI*, by Adam Wathan and Steve Schoger | Hierarchy, and making secondary actions look secondary | A commercial book, all rights reserved. Worth buying. |
+| Apple's Human Interface Guidelines | Text sizes and touch targets for a phone | Apple's copyright; published free to read |
+| WCAG 2.2, from the W3C | The audit checklist. Success criteria are cited by number and described in this repo's own words. | W3C document licence |
+
+sighted-design works alongside a dedicated design skill such as `frontend-design`. It does not include or replace one.
+
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT, for the text and code in this repo. See [LICENSE](LICENSE). The sources above keep their own terms.
