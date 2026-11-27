@@ -51,7 +51,7 @@ for (const file of files) {
 
 // 2. Neutral voice in everything a reader sees. Code fences and quoted example
 //    requests are skipped; so is this script and the rule files that describe the rule.
-const VOICE_EXEMPT = new Set(["AGENTS.md", "CONTRIBUTING.md", "CLAUDE.md"]);
+const VOICE_EXEMPT = new Set(["AGENTS.md", "CLAUDE.md"]);
 const FIRST_PERSON = /(?:^|[^A-Za-z'’"“])(I|I'm|I've|I'd|my|me|we|our|us)(?=[^A-Za-z'’]|$)/;
 for (const file of files.filter((f) => f.endsWith(".md"))) {
   if (VOICE_EXEMPT.has(relative(root, file))) continue;
@@ -116,7 +116,7 @@ for (const file of files.filter((f) => /\.(mjs|js)$/.test(f))) {
 }
 
 // 5. The repo-level files exist.
-for (const name of ["LICENSE", "README.md", "AGENTS.md", "CONTRIBUTING.md"]) {
+for (const name of ["LICENSE", "README.md", "AGENTS.md"]) {
   if (!existsSync(join(root, name))) fail(join(root, name), 0, "is missing");
 }
 

@@ -27,13 +27,15 @@ For one project only, copy it into that project's `.claude/skills/` folder.
 
 The agent picks a skill up from its description. You can also ask for it by name: "use the sighted-design skill on the settings page".
 
-## Contributing
+## How this repo is kept
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents working in this repo follow [AGENTS.md](AGENTS.md). Both come down to one command, which checks for private details, voice, and that every skill states its evidence and its sources:
+Coding agents working here follow [AGENTS.md](AGENTS.md): nothing private, a neutral voice, every skill stating its evidence and its sources, and nothing pushed without the owner saying so. One command checks most of it:
 
 ```bash
 node scripts/check.mjs
 ```
+
+This is a personal collection and is not looking for contributions. Fork it or copy from it freely.
 
 ## Sources and credit
 
